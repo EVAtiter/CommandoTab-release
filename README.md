@@ -49,6 +49,7 @@ The Calendar.app icon shows **today's date**, just like the real Dock.
 - Always shows the switcher **on the monitor under your mouse cursor** (multi-monitor friendly)
 - Looks the same as the standard macOS switcher (translucent blur, selection highlight, app-name label, 128pt icons)
 - Orders apps by MRU (most recently used)
+- With many apps open, icons shrink just like the standard switcher; apps that still don't fit at the minimum size are left out, least recently used first
 - Direct selection and click-to-confirm with the mouse
 - Lives in the menu bar (not shown in the Dock). Right-click (or Control-click) the menu bar icon for "About CommandoTab", "Launch at Login", and "Quit CommandoTab"
 - **Disable ⌘M / ⌘⌥M (window minimize)** via the menu item "Disable ⌘M Minimize" (on by default)
@@ -65,6 +66,7 @@ So CommandoTab creates that "left extended display" itself, as a **virtual displ
 - Windows that wander onto the virtual display are automatically moved back to your main display
 - The virtual display does not accept drops or clicks
 - Dock Jail pauses while displays are mirrored or during a remote session (shown in the menu)
+- Dock Jail is not available during Screen Sharing (Remote Desktop); it turns off when a connection starts
 - To get minimized windows back out of the jailed Dock, use "Restore All Minimized Windows"
 
 **Basic arrangement** (place the virtual display to the left):
