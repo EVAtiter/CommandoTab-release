@@ -50,7 +50,7 @@ The Calendar.app icon shows **today's date**, just like the real Dock.
 - Looks the same as the standard macOS switcher (translucent blur, selection highlight, app-name label, 128pt icons)
 - Orders apps by MRU (most recently used)
 - Direct selection and click-to-confirm with the mouse
-- Lives in the menu bar (not shown in the Dock), with an "Open at Login" option
+- Lives in the menu bar (not shown in the Dock). Right-click (or Control-click) the menu bar icon for "About CommandoTab", "Launch at Login", and "Quit CommandoTab"
 - **Disable ⌘M / ⌘⌥M (window minimize)** via the menu item "Disable ⌘M Minimize" (on by default)
 - **Restore All Minimized Windows** (from the menu, with ⌃⌥⌘M, or with the button at the top right of the switcher)
 - **Dock Jail**: push the standard Dock off your main display (onto a virtual display — handy alongside a high-function dock)
