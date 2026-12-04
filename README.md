@@ -51,7 +51,7 @@ The Calendar.app icon shows **today's date**, just like the real Dock.
 - Orders apps by MRU (most recently used)
 - With many apps open, icons shrink just like the standard switcher; apps that still don't fit at the minimum size are left out, least recently used first
 - Direct selection and click-to-confirm with the mouse
-- Lives in the menu bar (not shown in the Dock). Right-click (or Control-click) the menu bar icon for "About CommandoTab", "Launch at Login", and "Quit CommandoTab"
+- Lives in the menu bar (not shown in the Dock). "About CommandoTab", "Launch at Login", and "Quit CommandoTab" appear both in the menu you get by clicking the menu bar icon and in the one you get by right-clicking (or Control-clicking) it. Turn on "Short Menu" in the right-click menu to remove them from the click menu
 - **Disable ⌘M / ⌘⌥M (window minimize)** via the menu item "Disable ⌘M Minimize" (on by default)
 - **Restore All Minimized Windows** (from the menu, with ⌃⌥⌘M, or with the button at the top right of the switcher)
 - **Dock Jail**: push the standard Dock off your main display (onto a virtual display — handy alongside a high-function dock)
