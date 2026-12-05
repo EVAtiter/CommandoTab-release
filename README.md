@@ -66,6 +66,7 @@ So CommandoTab creates that "left extended display" itself, as a **virtual displ
 - Windows that wander onto the virtual display are automatically moved back to your main display
 - The virtual display does not accept drops or clicks
 - Dock Jail pauses while displays are mirrored or during a remote session (shown in the menu)
+- Dock Jail also pauses while your MacBook's lid is closed with no external display connected (it resumes when you open the lid)
 - Dock Jail is not available during Screen Sharing (Remote Desktop); it turns off when a connection starts
 - To get minimized windows back out of the jailed Dock, use "Restore All Minimized Windows"
 
